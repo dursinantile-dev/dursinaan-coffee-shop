@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dursinaan Coffee Shop</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">Dursinaan Coffee</div>
+    <nav id="nav-links" class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button id="menu-toggle" class="menu-toggle" aria-label="Toggle Menu">☰</button>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Freshly Brewed Tradition</h1>
+      <p>Experience rich, aromatic coffee crafted with care at Dursinaan Coffee Shop.</p>
+      <a href="#menu" class="btn">Explore Menu</a>
+    </div>
+  </section>
+
+  <section id="menu" class="section">
+    <h2>Our Menu</h2>
+    <div class="filter-buttons">
+      <button class="filter-btn active" data-category="all">All</button>
+      <button class="filter-btn" data-category="hot">Hot Coffee</button>
+      <button class="filter-btn" data-category="cold">Cold & Special</button>
+    </div>
+    <div id="menu-list" class="menu-grid"></div>
+
+    <div class="cart-box">
+      <h3>Your Order (<span id="cart-count">0</span>)</h3>
+      <ul id="cart-items"></ul>
+      <p class="cart-total">Total: $<span id="cart-total">0.00</span></p>
+      <button id="checkout-btn" class="btn">Place Order</button>
+      <p id="order-message" class="order-message"></p>
+    </div>
+  </section>
+
+  <section id="about" class="section alt-bg">
+    <h2>About Dursinaan Coffee Shop</h2>
+    <p>
+      Dursinaan Coffee Shop brings together quality beans, warm hospitality, and a cozy space
+      to relax, connect, and enjoy every cup.
+    </p>
+  </section>
+
+  <section id="contact" class="section">
+    <h2>Contact Us</h2>
+    <form id="contact-form" class="contact-form">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="email" id="email" placeholder="Your Email" required />
+      <textarea id="message" rows="4" placeholder="Your Message..." required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+      <p id="form-status" class="order-message"></p>
+    </form>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 Dursinaan Coffee Shop. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
